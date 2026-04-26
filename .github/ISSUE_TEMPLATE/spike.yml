@@ -1,0 +1,32 @@
+name: Spike / investigation
+description: Research or technical investigation
+title: "[Spike]: "
+labels: ["spike"]
+
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to answer
+      description: What are we trying to learn?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      placeholder: |
+        - Recommendation
+        - Options considered
+        - Risks
+        - Follow-up issues
+    validations:
+      required: true

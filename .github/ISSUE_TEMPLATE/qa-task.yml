@@ -1,0 +1,36 @@
+name: QA task
+description: Testing, verification, or regression work
+title: "[QA]: "
+labels: ["qa"]
+
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Test scope
+      description: What needs testing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: areas
+    attributes:
+      label: Areas to cover
+      placeholder: |
+        - [ ] Happy path
+        - [ ] Edge cases
+        - [ ] Regression checks
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Test environment
+      placeholder: Browser, OS, device, branch, build, etc.
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence / notes
+      description: Add screenshots, logs, or test notes if useful.
